@@ -353,3 +353,5 @@ By analyzing historical renewable energy data, performing data preprocessing, ap
 The Streamlit application makes the prediction process simple and interactive, allowing users to enter input values and obtain estimated energy output.
 
 This project demonstrates how Machine Learning can be applied to renewable energy forecasting and contribute to better energy planning and management.
+
+streamlit_deployment_url : https://8yuiazyrzabbjhawvtzfvz.streamlit.app/
